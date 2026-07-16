@@ -1,0 +1,13 @@
+{
+  "name": "mongoose",
+  "version": "1.0.0",
+  "description": "Mongoose database operations exercise",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mongoose": "^8.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
